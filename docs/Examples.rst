@@ -1,25 +1,30 @@
 Examples
 ========
 
-This page shows two example studies that demonstrate how to use the
+This page shows six example studies that demonstrate how to use the
 modelling framework. Each example includes the Python script used to run the
-study and the main results.
+study and the main results. The first examples vary a single parameter of the
+device or the module, and the later examples compare different models of the
+framework.
 
 .. contents:: On this page
    :local:
    :depth: 2
 
-Example 1: Title of the first study
------------------------------------
+Example 1: Effect of the layer thickness
+----------------------------------------
 
-Short description of the first study. Explain the goal, the device or module
-that is simulated, the location and the main settings that are used.
+This example shows how the thickness of a layer in the device influences its
+performance. The thickness of perovskite is varied from 250 to 500 nm,
+using the sweep option of the configuration file. For every thickness, the
+optical model calculates the absorptance, from which the photocurrent of each
+absorber and the energy yield follow.
 
 Python code
 ~~~~~~~~~~~
 
 The script below runs the study. The file is stored in
-``docs/example_scripts/runExampleVaryThicknessle_1.py``.
+``docs/example_scripts/runExampleVaryThickness.py``.
 
 .. literalinclude:: example_scripts/runExampleVaryThickness.py
    :language: python
@@ -32,34 +37,35 @@ Results
 ~~~~~~~
 
 .. figure:: figures/ExampleThicknessAbsorptance.png
-   :alt: Description of the first result of example 1
+   :alt: Absorptance as a function of the layer thickness
    :align: center
    :width: 80%
 
-   Description of the first figure of example 1. Explain what is shown on
-   the axes and what the main conclusion is.
-
-.. figure:: figures/ExampleThicknessYield.png
-   :alt: Description of the first result of example 1
-   :align: center
-   :width: 80%
-
-   Description of the second figure of example 1. Explain what is shown on
-   the axes and what the main conclusion is.
+   Absorptance of the absorbers as a function of the wavelength, for the
+   different layer thicknesses.
 
 .. figure:: figures/ExampleThicknessCurrent.png
-   :alt: Description of the second result of example 1
+   :alt: Photocurrent as a function of the layer thickness
    :align: center
    :width: 80%
 
-   Description of the third figure of example 1. Explain what is shown on
-   the axes and what the main conclusion is.
+   Short-circuit current density of the absorbers as a function of the layer
+   thickness.
 
-Example 2: Title of the second study
+.. figure:: figures/ExampleThicknessYield.png
+   :alt: Energy yield as a function of the layer thickness
+   :align: center
+   :width: 80%
+
+   Energy yield as a function of the layer thickness.
+
+Example 2: Effect of the module tilt
 ------------------------------------
 
-Short description of the second study. Explain the goal, how it differs from
-the first example, and which settings or parameters are changed.
+This example shows how the tilt of the module influences the energy yield. The
+tilt is varied from 10 to 40 degrees, and all other settings are kept
+the same. It also shows how the spectral irradiance on the module changes with
+the tilt.
 
 Python code
 ~~~~~~~~~~~
@@ -78,26 +84,27 @@ Results
 ~~~~~~~
 
 .. figure:: figures/ExampleTiltEnergyYield.png
-   :alt: Description of the first result of example 2
+   :alt: Energy yield as a function of the module tilt
    :align: center
    :width: 80%
 
-   Description of the first figure of example 2. Explain what is shown on
-   the axes and what the main conclusion is.
+   Energy yield as a function of the module tilt.
 
 .. figure:: figures/ExampleTiltSpectralIrradiance.png
-   :alt: Description of the second result of example 2
+   :alt: Spectral irradiance on the module for different tilts
    :align: center
    :width: 80%
 
-   Description of the second figure of example 2. Explain what is shown on
-   the axes and what the main conclusion is.
+   Spectral irradiance on the module for different tilts.
 
-Example 3: Title of the third study
-------------------------------------
+Example 3: Effect of a sub-bandgap reflector
+--------------------------------------------
 
-Short description of the thrid study. Explain the goal, how it differs from
-the first example, and which settings or parameters are changed.
+This example studies the effect of a sub-bandgap reflector (SBR) on the
+performance of the module. Light with an energy below the bandgap of the
+absorbers cannot be used, and heats up the module when it is absorbed. A
+reflector for this light can therefore lower the temperature and increase the
+energy yield. The example compares the module with and without the reflector.
 
 Python code
 ~~~~~~~~~~~
@@ -116,32 +123,33 @@ Results
 ~~~~~~~
 
 .. figure:: figures/ExampleSBRdaily.png
-   :alt: Description of the first result of example 2
+   :alt: Daily results with and without the sub-bandgap reflector
    :align: center
    :width: 80%
 
-   Description of the first figure of example 2. Explain what is shown on
-   the axes and what the main conclusion is.
+   Results for a single day, with and without the sub-bandgap reflector.
 
 .. figure:: figures/ExampleSBRtotal.png
-   :alt: Description of the second result of example 2
+   :alt: Total results with and without the sub-bandgap reflector
    :align: center
    :width: 80%
 
-   Description of the second figure of example 2. Explain what is shown on
-   the axes and what the main conclusion is.
+   Total results for the full year, with and without the sub-bandgap
+   reflector.
 
-Example 4: Title of the fourth study
-------------------------------------
+Example 4: Comparison of tracking modes
+---------------------------------------
 
-Short description of the thrid study. Explain the goal, how it differs from
-the first example, and which settings or parameters are changed.
+This example compares the energy yield of a fixed module with the yield of
+modules with different tracking systems. The tracking modes are described in
+the :doc:`Illumination` model. For every mode, the orientation of the module is
+recalculated for each hour, and all other settings are the same.
 
 Python code
 ~~~~~~~~~~~
 
 The script below runs the study. The file is stored in
-``docs/example_scripts/runExamprunExampleCompareTrackingleSBR.py``.
+``docs/example_scripts/runExampleCompareTracking.py``.
 
 .. literalinclude:: example_scripts/runExampleCompareTracking.py
    :language: python
@@ -154,18 +162,20 @@ Results
 ~~~~~~~
 
 .. figure:: figures/ExampleTracking.png
-   :alt: Description of the first result of example 2
+   :alt: Comparison of the energy yield for different tracking modes
    :align: center
    :width: 80%
 
-   Description of the first figure of example 4. Explain what is shown on
-   the axes and what the main conclusion is.
+   Energy yield for the different tracking modes.
 
-Example 5: Title of the fourth study
-------------------------------------
+Example 5: Comparison of illumination models
+--------------------------------------------
 
-Short description of the thrid study. Explain the goal, how it differs from
-the first example, and which settings or parameters are changed.
+This example compares the two illumination models: the simplified model and
+the view-factor model (see :doc:`Illumination`). The view-factor model includes
+the shading between module rows and the mounting height, while the simplified
+model does not. The same device and settings are simulated with both models,
+so the difference in the results is caused by the illumination model alone.
 
 Python code
 ~~~~~~~~~~~
@@ -184,18 +194,19 @@ Results
 ~~~~~~~
 
 .. figure:: figures/ExampleIlluminationModels.png
-   :alt: Description of the first result of example 2
+   :alt: Comparison of the simplified and the view-factor illumination models
    :align: center
    :width: 80%
 
-   Description of the first figure of example 5. Explain what is shown on
-   the axes and what the main conclusion is.
+   Comparison of the simplified and the view-factor illumination models.
 
-Example 6: Title of the fourth study
-------------------------------------
+Example 6: Comparison of thermal models
+---------------------------------------
 
-Short description of the thrid study. Explain the goal, how it differs from
-the first example, and which settings or parameters are changed.
+This example compares the temperature models of the thermal model: Ross, SAPM
+and Fuentes (see :doc:`ThermalModel`). The same device, location and
+irradiance are used for all models, so the differences in the module
+temperature and in the energy yield are caused by the thermal model alone.
 
 Python code
 ~~~~~~~~~~~
@@ -214,9 +225,8 @@ Results
 ~~~~~~~
 
 .. figure:: figures/ExampleThermalModels.png
-   :alt: Description of the first result of example 2
+   :alt: Comparison of the thermal models
    :align: center
    :width: 80%
 
-   Description of the first figure of example 5. Explain what is shown on
-   the axes and what the main conclusion is.
+   Comparison of the Ross, SAPM and Fuentes thermal models.
