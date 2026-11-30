@@ -4,13 +4,13 @@ Created on Wed Nov 18 11:42:12 2026
 
 @author: a6748
 """
-import matplotlib.pyplot as plt
 import matplotlib.cm as cm
 import matplotlib.colors as mcolors
+import matplotlib.pyplot as plt
 import numpy as np
-from utils.ey_config import load_config
-from run_config import sweepEYCalcPlus
 
+from run_config import sweepEYCalcPlus
+from utils.ey_config import load_config
 
 config = load_config('ExampleVaryTilt.yaml')
 

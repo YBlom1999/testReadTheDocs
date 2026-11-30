@@ -5,19 +5,22 @@ Created on Wed Nov 18 11:42:12 2026
 @author: a6748
 """
 import matplotlib.pyplot as plt
-import matplotlib.cm as cm
-import matplotlib.colors as mcolors
 import numpy as np
 
-from Optics.OpticsModule import OpticsModule
-from Illumination.Illumination import Illumination
-from EnergyYield.EnergyYield import EnergyYield
 from Electrics.solver_paths import validate_solver_paths
+from EnergyYield.EnergyYield import EnergyYield
+from Illumination.Illumination import Illumination
+from Optics.OpticsModule import OpticsModule
 from Thermal.thermal import thermalCalculation
-from utils.readInputs import prepareOpticsInput, prepareIrradianceInput, prepareElectricInput, prepareIlluminationInput
 from utils.ey_config import load_config, validate_thermal_settings
-from utils.period_inputs import prepare_period_inputs
 from utils.Parameters import Parameters
+from utils.period_inputs import prepare_period_inputs
+from utils.readInputs import (
+    prepareElectricInput,
+    prepareIlluminationInput,
+    prepareIrradianceInput,
+    prepareOpticsInput,
+)
 
 """
 This script provides an example of how sub bandgap reflectors can be studied with EYCalcPlus.
@@ -116,8 +119,8 @@ hours_sel = day_sel*24+np.arange(0,48)
 
 fig, (ax1, ax2) = plt.subplots(2,1, figsize=(10, 8))
 
-ax1.plot(np.arange(0,48),EY_ref['Pmpp'][hours_sel],color = 'blue',label = 'Ref.')
-ax1.plot(np.arange(0,48),EY_SBR['Pmpp'][hours_sel],color = 'red',label = 'SBR')
+ax1.plot(np.arange(0,48),EY_ref['device']['Pmpp'][hours_sel],color = 'blue',label = 'Ref.')
+ax1.plot(np.arange(0,48),EY_SBR['device']['Pmpp'][hours_sel],color = 'red',label = 'SBR')
 ax1.set_ylabel('Pmpp (W/m^2)')
 ax1.legend()
 ax1.set_title('Daily trend for 1 and 2 June')
@@ -129,7 +132,7 @@ ax2.legend()
 ax2.set_xlabel('Time (h)')
 
 # ── Plot energy yields and temperature────────────────────────────────────────
-EnergyYields = [EY_ref['Pmpp'].sum()/1e3,EY_SBR['Pmpp'].sum()/1e3]
+EnergyYields = [EY_ref['device']['Pmpp'].sum()/1e3,EY_SBR['device']['Pmpp'].sum()/1e3]
 temperatures = [ModuleTemperature_ref.flatten(), ModuleTemperature_SBR.flatten()]
 
 fig, (ax1, ax2) = plt.subplots(1,2, figsize=(10, 8))
