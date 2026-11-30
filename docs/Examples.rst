@@ -230,3 +230,36 @@ Results
    :width: 80%
 
    Comparison of the Ross, SAPM and Fuentes thermal models.
+
+Example 7: Comparison of 2T and 4T configuration
+---------------------------------------
+
+This example compares the performance of a 2T and 4T module, and
+plots the monthly generated electricity. Since 4T modules do not require
+current matching, they have a larger energy yield.
+It should be realized that it is assumed both configurations have
+the same optical and electrical performances, which is often not the case.
+For more details on this comparison, `this publication <https://doi.org/10.1002/pip.70066>`__ can be studied.
+
+Python code
+~~~~~~~~~~~
+
+The script below runs the study. The file is stored in
+``docs/example_scripts/runExampleCompareThermalModels.py``.
+
+.. literalinclude:: example_scripts/runExampleCompare2T4T.py
+   :language: python
+   :linenos:
+   :caption: runExampleCompare2T4T.py
+
+You can also download the script: :download:`runExampleCompare2T4T.py <example_scripts/runExampleCompare2T4T.py>`.
+
+Results
+~~~~~~~
+
+.. figure:: figures/ExampleConfigurationComparison.png
+   :alt: Comparison of the terminal configurations
+   :align: center
+   :width: 80%
+
+   Comparison of the 2T and 4T configuration.
