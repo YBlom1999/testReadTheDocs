@@ -68,6 +68,7 @@ It should be realized, however, that this is the annual average value, and misma
 As a final result, the figure below shows the energy yield for different thicknesses.
 For this case study, the optimal thickness is 350 nm, as this thickness is closest to the point where
 the subcells are matched.
+
 .. figure:: figures/ExampleThicknessYield.png
    :alt: Energy yield as a function of the layer thickness
    :align: center
@@ -151,6 +152,7 @@ Once the script is run, the following figures will be generated.
 The first figure shows the difference in daily trend between the two cases.
 The SBR-case has a lower module temperature in the middle of the day.
 This leads then to a slighly higher output power.
+
 .. figure:: figures/ExampleSBRdaily.png
    :alt: Daily results with and without the sub-bandgap reflector
    :align: center
@@ -200,6 +202,7 @@ While east-west tracking improves the received irradiance in the morning and eve
 it has a lower irradiance in the middle of the day, as it is horizontal at midday.
 The Dual axis tracking system received the most irradiance, as it always facing the sun.
 As result, the annual energy yield is highest for the dual axis system (in the right).
+
 .. figure:: figures/ExampleTracking.png
    :alt: Comparison of the energy yield for different tracking modes
    :align: center
@@ -235,6 +238,7 @@ The script plots the received spectral irradiance on the front and rear side of 
 for both illumination models.
 It can be seen that the front irradiance is very similar, but the view factor model
 predicts significantly less irradiance on the rear side.
+
 .. figure:: figures/ExampleIlluminationModels.png
    :alt: Comparison of the simplified and the view-factor illumination models
    :align: center
@@ -269,6 +273,7 @@ The script produces the figure below, which shows the daily trend for the
 output power and module temperature on the first and second of June.
 It can be seen how the thermal models predict different temperatures, which
 in turn affect the output power.
+
 .. figure:: figures/ExampleThermalModels.png
    :alt: Comparison of the thermal models
    :align: center
@@ -307,6 +312,7 @@ current matching, they have a larger energy yield.
 It should be realized that it is assumed both configurations have
 the same optical and electrical performances, which is often not the case.
 For more details on this comparison, `this publication <https://doi.org/10.1002/pip.70066>`__ can be studied.
+
 .. figure:: figures/ExampleConfigurationComparison.png
    :alt: Comparison of the terminal configurations
    :align: center
