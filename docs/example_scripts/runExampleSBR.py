@@ -121,13 +121,13 @@ fig, (ax1, ax2) = plt.subplots(2,1, figsize=(10, 8))
 
 ax1.plot(np.arange(0,48),EY_ref['device']['Pmpp'][hours_sel],color = 'blue',label = 'Ref.')
 ax1.plot(np.arange(0,48),EY_SBR['device']['Pmpp'][hours_sel],color = 'red',label = 'SBR')
-ax1.set_ylabel('Pmpp (W/m^2)')
+ax1.set_ylabel('Pmpp (W/m²)')
 ax1.legend()
 ax1.set_title('Daily trend for 1 and 2 June')
 
 ax2.plot(np.arange(0,48),ModuleTemperature_ref[hours_sel],color = 'blue',label = 'Ref.')
 ax2.plot(np.arange(0,48),ModuleTemperature_SBR[hours_sel],color = 'red',label = 'SBR')
-ax2.set_ylabel('Tmod (C)')
+ax2.set_ylabel('Tmod (°C)')
 ax2.legend()
 ax2.set_xlabel('Time (h)')
 

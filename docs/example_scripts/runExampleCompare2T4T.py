@@ -57,7 +57,7 @@ ax.bar(x + width / 2, monthly_4T_bot, width,
        color='darkorange', label='4T bottom (Si)')
 
 ax.set_xlabel('Month')
-ax.set_ylabel('Energy Yield (kWh/m²)')
+ax.set_ylabel('Energy Yield (kWh)')
 ax.set_title('Monthly Energy Yield: 2T vs 4T Module')
 ax.set_xticks(x)
 ax.set_xticklabels(month_labels)

@@ -23,7 +23,7 @@ fig, ax = plt.subplots(figsize=(8, 5))
 
 ax.plot(tilt, energy_yield/1e3, marker='o', color='steelblue', linewidth=2)
 
-ax.set_xlabel('Tilt (nm)')
+ax.set_xlabel('Tilt (°)')
 ax.set_ylabel('Energy Yield (kWh/m²)')
 ax.set_title('Energy Yield vs Tilt')
 
