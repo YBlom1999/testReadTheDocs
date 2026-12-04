@@ -4,8 +4,7 @@ Acknowledgements
 Funding
 -------
 
-This work was supported by the funding body or project name under grant
-number XXXXXX.
+This work was supported by the ScienceServe: Boosting Research Software at Helmholtz
 
 Contributors
 ------------
@@ -13,19 +12,12 @@ Contributors
 We thank the following people for their contributions to the development of
 this software:
 
-- Name Surname, Affiliation
-- Name Surname, Affiliation
-- Name Surname, Affiliation
-
-Software and data
------------------
-
-This project builds on the work of others. We acknowledge the following
-open-source software and data sources:
-
-- `Package name <https://example.com>`_: short description of how it is used
-- `Package name <https://example.com>`_: short description of how it is used
-- Data source or dataset: short description and reference
+- Ulrich Wilhelm Paetzold, Institute of Microstructure Technology (IMT), Karlsruhe Institute of Technology 
+- hristiane Becker, Dept. Optics for Solar Energy (SE-AOPT), Helmholtz Zentrum Berlin für Materialien und Energie GmbH 
+- Klaus Jäger, Dept. Optics for Solar Energy (SE-AOPT), Helmholtz-Zentrum Berlin für Materialien und Energie GmbH 
+- Seyedamir Orooji, Institute of Microstructure Technology (IMT), Karlsruhe Institute of Technology
+- Jonas Schaible, Dept. Optics for Solar Energy (SE-AOPT), Helmholtz-Zentrum Berlin für Materialien und Energie GmbH
+- Youri Blom, Dept. Optics for Solar Energy (SE-AOPT), Helmholtz-Zentrum Berlin für Materialien und Energie GmbH
 
 How to cite
 -----------

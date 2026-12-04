@@ -9,6 +9,7 @@ Welcome to the documentation for EYCalcPlus.
 
    installation
    Methodology
+   API
    Tutorial
    Examples
    RelevantLiterature
