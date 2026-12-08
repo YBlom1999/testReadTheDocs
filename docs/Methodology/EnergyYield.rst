@@ -200,10 +200,10 @@ This is done via the following equations:
 
 .. math::
 
-   V_{oc,mod}(t) = V_{oc,cell}(t) \frac{\cdot N_{cells}}{N_{strings}}
-   V_{mpp,mod}(t) = V_{mpp,cell}(t) \frac{\cdot N_{cells}}{N_{strings}}
-   I_{sc,mod}(t) = J_{sc,cell}(t) \cdot A_{cells} \cdot N_{strings}
-   I_{mpp,mod}(t) = J_{mpp,cell}(t) \cdot A_{cells} \cdot N_{strings}
+   V_{oc,mod}(t) &= V_{oc,cell}(t) \frac{\cdot N_{cells}}{N_{strings}} \\
+   V_{mpp,mod}(t) &= V_{mpp,cell}(t) \frac{\cdot N_{cells}}{N_{strings}} \\
+   I_{sc,mod}(t) &= J_{sc,cell}(t) \cdot A_{cells} \cdot N_{strings} \\
+   I_{mpp,mod}(t) &= J_{mpp,cell}(t) \cdot A_{cells} \cdot N_{strings}
 
 where :math:`N_{cells}` is the number of cells in the module, and :math:`N_{strings}`
 is the number of parallel strings.
