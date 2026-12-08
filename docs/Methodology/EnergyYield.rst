@@ -88,14 +88,8 @@ this gives:
 
 .. math::
 
-   J_{sc,k}(t) = C \cdot CE_k \int \sum_{\theta}
+   J_{sc,k}(t) = \frac{q}{hc}\cdot 10^{-10} \cdot CE_k \int \sum_{\theta}
    A_k(\lambda,\theta)\, I_{front}(\lambda,\theta,t)\, \lambda \, d\lambda
-
-with the constant
-
-.. math::
-
-   C = \frac{q}{hc}\cdot 10^{-10}
 
 where :math:`q` is the elementary charge, :math:`h` is the Planck constant and
 :math:`c` is the speed of light. The factor :math:`10^{-10}` converts the
@@ -186,7 +180,7 @@ collection efficiency is degraded, so the degradation factor is multiplied with
 
 .. math::
 
-   J_{sc,k}(t) \rightarrow J_{sc,k}(t)\, DF_k(t)
+   J_{sc,k-deg}(t) = J_{sc,k}(t) \cdot DF_k(t)
 
 The other options (series resistance, shunt resistance and dark current)
 require the numerical solver.
@@ -197,6 +191,22 @@ constant stress. The hour index then represents the accumulated stress time,
 and not a calendar hour. Otherwise, the degradation is calculated for real
 weather conditions. A degradation state at the start of the simulation can be
 supplied.
+
+Module performance
+------------------
+As a final step, the calculated cell voltages and current densities can be transferred
+into a module voltage and current.
+This is done via the following equations:
+
+.. math::
+
+   V_{oc,mod}(t) = V_{oc,cell}(t) \frac{\cdot N_{cells}}{N_{strings}}
+   V_{mpp,mod}(t) = V_{mpp,cell}(t) \frac{\cdot N_{cells}}{N_{strings}}
+   I_{sc,mod}(t) = J_{sc,cell}(t) \cdot A_{cells} \cdot N_{strings}
+   I_{mpp,mod}(t) = J_{mpp,cell}(t) \cdot A_{cells} \cdot N_{strings}
+
+where :math:`N_{cells}` is the number of cells in the module, and :math:`N_{strings}`
+is the number of parallel strings.
 
 Output
 ------

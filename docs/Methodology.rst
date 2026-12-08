@@ -33,7 +33,7 @@ of the module:
    irradiance, the module temperature and the electrical parameters to
    calculate the energy yield.
 
-Models
+Modelling steps
 ------
 
 Spectral irradiance model
